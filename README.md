@@ -1,85 +1,112 @@
-<!-- Animated Header -->
+<!-- Futuristic Animated Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&text=Zaid%20Bin%20Zaki%20⚡&fontAlign=50&fontAlignY=40&color=gradient&customColorList=2,12,20,30,40,50" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&text=Zaid%20Bin%20Zaki%20⚡&fontAlign=50&fontAlignY=40&color=0:2b1055,100:7597de&animation=twinkling" alt="header" />
 </p>
 
-<h2 align="center">✨ AI Engineer | Data Scientist | Building the Future with Intelligence ✨</h2>
+<h2 align="center">💡 AI Engineer | Data Scientist | Innovating with Intelligence & Automation 💡</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=58A6FF&size=26&center=true&vCenter=true&width=700&lines=AI+Engineer+@+Jazz;Machine+Learning+%7C+Deep+Learning+%7C+LLMs;RAG+Chatbots+%7C+Voice+Agents+%7C+LangGraph;Turning+Data+Into+Decisions+💡;Empowering+the+Future+with+AI+⚙️" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=33FFCC&size=26&center=true&vCenter=true&width=900&lines=AI+Engineer+@+Jazz;RAG+Chatbots+%7C+AWS+Kendra+%7C+LangChain+%7C+EC2;Deep+Learning+%7C+Automation+%7C+Voice+AI;Turning+Data+Into+Decisions+and+Intelligence+Into+Impact" />
 </p>
 
 ---
 
-## 🧩 About Me
-💫 I’m **Zaid Bin Zaki**, an **AI Engineer** passionate about creating intelligent systems that think, learn, and evolve.  
-🌍 Based in **Islamabad, Pakistan**, I specialize in **Machine Learning, LLMs, Automation, and Voice AI**.  
+## 🧠 About Me
+🧬 **AI Engineer passionate about creating systems that think, learn, and evolve**.  
 🏆 Winner of **NUST Science Bee**, **AIRTECH DataQuest**, and **VisionRD AI Hackathon**.  
-🎖️ Represented Pakistan in **Turkey Robotics Competition**, achieving **3rd place**.  
-📧 **zaidkhanoo58@gmail.com** | ☎️ **(+92)-331-5824134**
+🤖 Builder of **LLM-based chatbots, RAG pipelines, voice agents, and automation tools**.  
+🎯 Goal: To pioneer **next-gen AI architectures** that scale across industries.  
+📍 **Islamabad, Pakistan** | ✉️ **zaidkhanoo58@gmail.com** | ☎️ **(+92)-331-5824134**
 
 ---
 
-## ⚡ Experience Timeline
+## ⚙️ Professional Experience
 
-### 🧠 Magnum Opus System Corp | *AI Engineer* (Sept 2024 – Present)
-🚀 Built **Data Lens** — AI-powered data analysis for CSVs, Excel & chatbots.  
-🧩 Created **Magnum Opus Chatbot**, a RAG-based AI using LangChain & OpenAI.  
-🤖 Automated **ticket verification workflows** with agentic pipelines.
-
-### 💡 Bitsol Solutions | *AI Intern* (Jun 2024 – Sept 2024)
-🌐 Developed a **RAG chatbot** that scrapes web data & generates context-aware answers.  
-🛠️ Deployed via **Google Cloud Functions**, containerized frontend via **Mesop**.
-
-### ⚙️ Mercurial Minds | *AI Intern* (Jun 2022 – Aug 2022)
-🤖 Built **RPA scripts** to automate operations and streamline workflows.
-
-### 💻 Itroos Pvt Ltd | *Web Developer Intern* (May 2019 – Jul 2019)
-🎨 Designed WordPress websites with advanced HTML, CSS & Bootstrap customizations.
+### 🛰️ **Jazz Pakistan** | *Data Science & AI Engineer* (March 2025 – Present)
+🌩️ Built and deployed **RAG-based AI chatbots** on **AWS EC2**, integrating **LangChain**, **Amazon Kendra**, and **OpenAI APIs**.  
+🧠 Designed **retrieval pipelines** for enterprise document search and intelligent assistants.  
+☁️ Managed **AWS services** including **EC2, Lambda, and S3** for model deployment and automation.  
+🔐 Developed secure data connectors using **IAM roles and Kendra indexes** for scalable RAG solutions.  
+🧩 Created **AI-powered knowledge assistants** for internal Jazz operations and employee tools.  
+🗣️ Built **voice-enabled AI agents** using TTS and ASR pipelines with AWS Transcribe + Polly.  
+📊 Collaborated with data teams to optimize ML models for real-time insights and analytics dashboards.
 
 ---
 
-## 🧬 Technical Arsenal
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,js,react,nodejs,postgresql,mongodb,tensorflow,pytorch,aws,gcp,docker,html,css,vscode,git,figma,n8n" />
-</p>
-
-<p align="center">
-  <img src="https://github-widgetbox.vercel.app/api/profile?username=ZaidZaki24&theme=darkmode" />
-</p>
+### 🧩 **Magnum Opus System Corp** | *AI Engineer* (Sept 2024 – Mar 2025)
+🚀 Built **Data Lens**, a data analysis AI that processes CSV/Excel files with LLM chatbots.  
+💬 Created **Magnum Opus Chatbot**, a RAG-based conversational assistant with LangChain + OpenAI.  
+🧰 Automated ticket verification through agentic workflows analyzing email chains.  
+📈 Integrated AI-driven analytics into enterprise dashboards using FastAPI and Plotly.
 
 ---
 
-## 🧠 AI Projects
-
-### 🤖 DeepSeek Assistant
-🚀 Chrome Extension with **Voice-to-Text**, **Image Captioning**, and **AI Chat** using Gemini API.  
-🧩 Enhanced DeepSeek UX for smarter interactions — **deployed to Chrome Web Store**.
-
-### 📊 DataLens OpenAI
-📁 Structured data analysis toolkit with **LangChain + Django + RAG + Charts**.  
-💬 Conversational insights from CSVs, Excel, and SQL data sources.
-
-### 🏏 CricMic
-🏏 Real-time **AI cricket commentator** using Transformers + OpenCV + TTS.  
-🎙️ Generates emotion-rich, human-like commentary.
+### 💡 **Bitsol Solutions** | *AI Intern* (Jun 2024 – Sept 2024)
+🧠 Designed a **web scraping RAG chatbot** that integrates knowledge bases dynamically.  
+☁️ Deployed projects using **Google Cloud Functions** and **Mesop UI** for interactive chat UIs.  
+🔧 Containerized entire AI systems using Docker for scalable cloud deployment.
 
 ---
 
-## 🌍 Deployed Web Projects
+### ⚙️ **Mercurial Minds** | *AI Intern* (Jun 2022 – Aug 2022)
+🤖 Built **RPA automations** for telecom workflows and backend systems.  
+🛠️ Developed scripts for process optimization and robotic workflow integration.
 
-| 🌐 Project | 🔗 Live Link | 🧠 Description |
-|------------|--------------|----------------|
+---
+
+### 💻 **Itroos Pvt Ltd** | *Web Developer Intern* (May 2019 – Jul 2019)
+🌐 Developed **WordPress and Bootstrap websites** with dynamic user interfaces.  
+🎨 Customized plugins and themes, strengthening frontend UI/UX skills.
+
+---
+
+## 🧬 Skills & Tools
+
+**Languages:** Python 🐍 | JavaScript ⚙️ | C++ 💻 | HTML5 🌐 | CSS3 🎨  
+**AI/ML Frameworks:** TensorFlow, PyTorch, Keras, Scikit-learn, Transformers, LangChain, LlamaIndex  
+**Cloud & DevOps:** AWS (EC2, S3, Lambda, Kendra, Polly), GCP, Docker, FastAPI, Flask  
+**Databases:** MongoDB, PostgreSQL, SQL  
+**Other Tools:** Streamlit, n8n, VS Code, Figma, WordPress  
+**Specialties:** RAG Pipelines | Agentic Workflows | Chatbots | Voice AI | LLM Integrations
+
+---
+
+## 🌍 Featured Projects
+
+| 🚀 Project | 🔗 Live Demo | 🧠 Description |
+|-------------|-------------|----------------|
 | ⚖️ **HelpMeLaw** | [helpmeLaw.us](https://helpmeLaw.us) | Legal AI Chatbot using RAG + LangChain |
-| 💰 **SFSP** | [sfsp.us](https://sfsp.us) | Financial AI automation dashboard |
-| 🖥️ **WebZone** | [webzone.pk](https://webzone.pk) | Web hosting and domain management platform |
-| 🏢 **Impex Professionals** | [impexprofessionals.com](https://impexprofessionals.com) | B2B trading and logistics website |
-| 🧩 **Feniva Frontend** | [Feniva App](https://feniva-frontend-b5g25vg0c-feniva-project.vercel.app/) | AI-enhanced Next.js web interface |
+| 💰 **SFSP** | [sfsp.us](https://sfsp.us) | Finance AI Portal for smart document Q&A |
+| 🌐 **WebZone** | [webzone.pk](https://webzone.pk) | Web hosting and domain automation portal |
+| 🏢 **Impex Professionals** | [impexprofessionals.com](https://impexprofessionals.com) | Business B2B logistics and import-export platform |
+| 🧩 **Feniva Frontend** | [Feniva App](https://feniva-frontend-b5g25vg0c-feniva-project.vercel.app/) | AI-enhanced Next.js app with chat-based features |
 
 ---
 
-## 📊 GitHub Analytics
+## 🧠 Highlighted AI Projects
+
+### 🧩 **DeepSeek Assistant**
+🧠 Chrome extension that enhances DeepSeek AI with **voice input, image captioning**, and sidebar chat.  
+🚀 Deployed to Chrome Web Store — integrates **Gemini API**, Python, and JavaScript.
+
+### 📈 **DataLens OpenAI**
+📊 An AI-powered structured data analysis toolkit using **RAG + Django + LangChain**.  
+📁 Generates data visualizations, charts, and summaries from CSV/Excel/DB files.
+
+### 🏏 **CricMic**
+🎙️ AI-based cricket commentary engine using **Transformers + TTS + OpenCV**.  
+🏆 Generates emotionally adaptive commentary for cricket clips in real time.
+
+---
+
+## 🧠 Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,aws,gcp,fastapi,flask,postgresql,mongodb,docker,js,html,css,react,nodejs,github,vscode,figma,n8n" />
+</p>
+
+---
+
+## 📊 GitHub Analytics & Visuals
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ZaidZaki24&show_icons=true&theme=tokyonight" width="47%"/>
@@ -87,42 +114,39 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZaidZaki24&theme=tokyo-night&bg_color=0D1117&color=70A5FD&line=00B4D8&point=FFFFFF" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZaidZaki24&theme=react-dark&bg_color=0D1117&color=70A5FD&line=00B4D8&point=FFFFFF" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ZaidZaki24&theme=radical&no-frame=true&no-bg=true&margin-w=10" />
 </p>
 
 ---
 
 ## 🎓 Education
 
-🎓 **FAST National University of Computer & Emerging Sciences (Islamabad)**  
-📘 **BS in Artificial Intelligence (Expected: May 2025)**  
-🏆 Awards:  
-- 🥇 NUST Science Bee X Speed Programming Winner  
-- 🥇 AIRTECH DataQuest 2024 Winner  
-- 🥈 VisionRD AI Hackathon Finalist  
-- 🥉 Firefighter Robot – Turkey Robotics (3rd Place)
+🎓 **FAST-NUCES Islamabad**  
+📘 *BS in Artificial Intelligence (Expected: May 2025)*  
+
+🏅 **Awards & Achievements**  
+🏆 Winner – NUST Science Bee X Speed Programming  
+🏆 Winner – AIRTECH DataQuest 2024  
+🥈 Finalist – VisionRD AI Hackathon  
+🥉 Fire Fighter Robot – Turkey Robotics Competition  
 
 ---
 
 ## 📜 CV Snapshot
-
 📍 **Location:** Islamabad, Pakistan  
-📧 **Email:** zaidkhanoo58@gmail.com  
+✉️ **Email:** zaidkhanoo58@gmail.com  
 🔗 **LinkedIn:** [linkedin.com/in/zaidbinzaki](https://linkedin.com/in/zaidbinzaki)  
 💻 **GitHub:** [github.com/ZaidZaki24](https://github.com/ZaidZaki24)  
-📱 **Phone:** (+92)-331-5824134
+📱 **Phone:** (+92)-331-5824134  
 
 💼 **Summary:**  
-AI Engineer with deep expertise in **Python, ML, LLMs, and Automation**, experienced in **building chatbots, agentic systems, and cloud-based solutions**. Skilled in integrating AI into business workflows to create scalable, intelligent applications.
-
----
-
-## 🪄 Aesthetic Quote Zone
-
-> 🌌 *"Don’t create AI that mimics intelligence — create AI that multiplies it."*  
-> ⚙️ *"Automate the routine. Amplify the human."*  
-> 💎 *"Code is art — AI is its soul."*  
-> 🔮 *"Dream in algorithms, execute in intelligence."*
+Experienced **AI Engineer** skilled in Python, LLMs, Machine Learning, and AWS.  
+Worked on **enterprise-grade RAG chatbots**, **data automation pipelines**, and **voice AI systems**.  
+Focused on integrating intelligence into real-world systems through scalable automation.
 
 ---
 
@@ -137,6 +161,15 @@ AI Engineer with deep expertise in **Python, ML, LLMs, and Automation**, experie
 
 ---
 
+## ✨ Inspirational Zone
+
+> 🧠 *"Artificial Intelligence is not the future — it’s the present reinvented intelligently."*  
+> 🔮 *"Don’t just use models. Build intelligence that adapts, evolves, and scales."*  
+> ⚙️ *"From data to insight — from insight to automation — from automation to transformation."*  
+> 💫 *"AI isn’t replacing humans; it’s redefining human potential."*
+
+---
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00B4D8&height=120&section=footer&text=🚀%20Crafted%20with%20Intelligence%20by%20Zaid%20Bin%20Zaki%20🤖&fontSize=20&fontColor=FFFFFF" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7597de,100:2b1055&height=120&section=footer&text=🚀%20Crafted%20with%20Precision%20by%20Zaid%20Bin%20Zaki%20🤖&fontSize=22&fontColor=FFFFFF" />
 </p>
