@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset="1" stop-color="#c9a227"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d12"/><stop offset="1" stop-color="#16130a"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17171f"/><stop offset="1" stop-color="#101015"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a227" stop-opacity="0"/><stop offset=".5" stop-color="#f7e08a"/><stop offset="1" stop-color="#c9a227" stop-opacity="0"/></linearGradient>
+</defs><style></style><rect x="40" y="11" width="820" height="1.5" fill="#2a2a35"/>
+<rect x="40" y="10.5" width="220" height="2.5" fill="url(#sh)" rx="1"><animate attributeName="x" values="40;640;40" dur="6s" repeatCount="indefinite"/></rect>
+<polygon points="450,4 458,12 450,20 442,12" fill="url(#g)"/></svg>

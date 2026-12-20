@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset="1" stop-color="#c9a227"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d12"/><stop offset="1" stop-color="#16130a"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17171f"/><stop offset="1" stop-color="#101015"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9a227" stop-opacity="0"/><stop offset=".5" stop-color="#f7e08a"/><stop offset="1" stop-color="#c9a227" stop-opacity="0"/></linearGradient>
+</defs><style></style><rect width="900" height="330" rx="20" fill="url(#bg)" stroke="#2a2a35"/>
+<rect x="0" y="0" width="900" height="4" rx="2" fill="url(#g)"/>
+<circle cx="800" cy="60" r="150" fill="#c9a227" opacity=".05"/>
+<text x="44" y="70" font-size="13" letter-spacing="4" fill="#c9a227" font-weight="600">WHO I AM</text>
+<text x="44" y="118" font-size="42" font-weight="800" fill="url(#g)">Zaid Bin Zaki</text>
+<text x="44" y="150" font-size="17" fill="#e8e6e3">AI Engineer  ·  Researcher  ·  Educator</text>
+<text x="44" y="198" font-size="15" fill="#9a9aa5" font-style="italic">"I build intelligence that learns, speaks, sees</text>
+<text x="44" y="220" font-size="15" fill="#9a9aa5" font-style="italic"> and ships. Prototypes are easy. Production is the craft."</text>
+<rect x="44" y="258" width="150" height="34" rx="17" fill="none" stroke="#c9a227"/><text x="119" y="280" font-size="13" fill="#f7e08a" text-anchor="middle">Islamabad, Pakistan</text>
+<rect x="206" y="258" width="150" height="34" rx="17" fill="none" stroke="#3a3a48"/><text x="281" y="280" font-size="13" fill="#c9c9d2" text-anchor="middle">2+ yrs in production AI</text>
+<line x1="470" y1="50" x2="470" y2="280" stroke="#2a2a35"/>
+<text x="506" y="82" font-size="11" letter-spacing="3" fill="#c9a227" font-weight="600">FOCUS</text><text x="506" y="106" font-size="16" fill="#e8e6e3">GenAI · Agentic AI · RAG · Vision · LLMOps</text><text x="506" y="128" font-size="11" letter-spacing="3" fill="#c9a227" font-weight="600">RESEARCH</text><text x="506" y="152" font-size="16" fill="#e8e6e3">UAV wildfire smoke forecasting</text><text x="506" y="174" font-size="11" letter-spacing="3" fill="#c9a227" font-weight="600">TEACHING</text><text x="506" y="198" font-size="16" fill="#e8e6e3">Agentic AI course · 20+ students</text><text x="506" y="220" font-size="11" letter-spacing="3" fill="#c9a227" font-weight="600">LANGUAGES</text><text x="506" y="244" font-size="16" fill="#e8e6e3">English · Urdu · Turkish</text><text x="506" y="266" font-size="11" letter-spacing="3" fill="#c9a227" font-weight="600">EDUCATION</text><text x="506" y="290" font-size="16" fill="#e8e6e3">BS in Artificial Intelligence</text></svg>
